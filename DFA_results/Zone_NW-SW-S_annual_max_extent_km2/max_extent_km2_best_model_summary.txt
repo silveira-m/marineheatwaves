@@ -1,0 +1,136 @@
+Parameter: max_extent_km2 
+Filter: Zone_NW-SW-S 
+Time aggregation: annual 
+Selected model (m = 3 , equalvarcov ) - degenerate: FALSE 
+
+  m R_structure      AICc   logLik converged degenerate min_R_variance
+1 3 equalvarcov -405.1005 249.6931     FALSE      FALSE      0.7841459
+  min_Q_variance degenerate_R_series degenerate_Q_trend delta_AICc AICc_support
+1              1                <NA>               <NA>   945.4039   No support
+
+MODEL OBJECT:
+
+MARSS fit is
+Estimation method: kem 
+Convergence test: conv.test.slope.tol = 0.5, abstol = 0.001
+WARNING: Abstol convergence only no log-log convergence.
+ maxit (=5000) reached before log-log convergence.
+ The likelihood and params might not be at the ML values.
+ Try setting control$maxit higher.
+Log-likelihood: 249.6931 
+AIC: -411.3862   AICc: -405.1005   
+ 
+          Estimate
+Z.11       0.61606
+Z.21       0.58515
+Z.31       0.61384
+Z.41       0.62271
+Z.51       0.61201
+Z.61       0.00490
+Z.71      -0.00812
+Z.81       0.00323
+Z.91      -0.03477
+Z.101     -0.00514
+Z.111     -0.57387
+Z.121     -0.53843
+Z.131     -0.53843
+Z.141     -0.52124
+Z.151     -0.56200
+Z.22       0.11044
+Z.32       0.05879
+Z.42       0.02606
+Z.52       0.01427
+Z.62      -0.29371
+Z.72      -0.30898
+Z.82      -0.29640
+Z.92      -0.29183
+Z.102     -0.28927
+Z.112      0.02300
+Z.122      0.46556
+Z.132      0.46556
+Z.142      0.34501
+Z.152      0.19238
+Z.33      -0.00339
+Z.43       0.00997
+Z.53       0.00105
+Z.63       0.49028
+Z.73       0.62116
+Z.83       0.59116
+Z.93       0.60456
+Z.103      0.58394
+Z.113     -0.30014
+Z.123      0.04955
+Z.133      0.04955
+Z.143     -0.02132
+Z.153     -0.14377
+R.diag     0.78415
+R.offdiag  0.77843
+Initial states (x0) defined at t=0
+
+Standard errors have not been calculated. 
+Use MARSSparamCIs to compute CIs and bias estimates.
+
+Convergence warnings
+21 warnings. First 10 shown.  Type cat(object$errors) to see the full list.
+ Warning: the  Z.61  parameter value has not converged.
+ Warning: the  Z.71  parameter value has not converged.
+ Warning: the  Z.81  parameter value has not converged.
+ Warning: the  Z.91  parameter value has not converged.
+ Warning: the  Z.101  parameter value has not converged.
+ Warning: the  Z.82  parameter value has not converged.
+ Warning: the  Z.92  parameter value has not converged.
+ Warning: the  Z.102  parameter value has not converged.
+ Warning: the  Z.112  parameter value has not converged.
+ Warning: the  Z.122  parameter value has not converged.
+
+
+TIDY:
+        term     estimate  std.error      conf.low      conf.up
+1       Z.11  0.616064147 0.12230943  3.763421e-01  0.855786233
+2       Z.21  0.585151717 0.12260443  3.448514e-01  0.825451985
+3       Z.31  0.613840701 0.12259925  3.735506e-01  0.854130814
+4       Z.41  0.622713266 0.12272360  3.821794e-01  0.863247095
+5       Z.51  0.612009167 0.12204980  3.727959e-01  0.851222385
+6       Z.61  0.004904798 0.16773071 -3.238414e-01  0.333650957
+7       Z.71 -0.008123741 0.19028626 -3.810780e-01  0.364830481
+8       Z.81  0.003230071 0.18413535 -3.576686e-01  0.364128730
+9       Z.91 -0.034767747 0.18603990 -3.993993e-01  0.329863765
+10     Z.101 -0.005135698 0.18232114 -3.624786e-01  0.352207164
+11     Z.111 -0.573866832 0.13793297 -8.442105e-01 -0.303523188
+12     Z.121 -0.538430584 0.15704254 -8.462283e-01 -0.230632857
+13     Z.131 -0.538430584 0.15704254 -8.462283e-01 -0.230632857
+14     Z.141 -0.521240742 0.13937772 -7.944161e-01 -0.248065428
+15     Z.151 -0.561995365 0.13001743 -8.168249e-01 -0.307165879
+16      Z.22  0.110444724 0.01794073  7.528155e-02  0.145607900
+17      Z.32  0.058793013 0.01417546  3.100963e-02  0.086576399
+18      Z.42  0.026056260 0.01326661  5.417587e-05  0.052058343
+19      Z.52  0.014270171 0.01276546 -1.074967e-02  0.039290015
+20      Z.62 -0.293708568 0.14477657 -5.774654e-01 -0.009951711
+21      Z.72 -0.308983821 0.16444802 -6.312960e-01  0.013328385
+22      Z.82 -0.296397146 0.15866086 -6.073667e-01  0.014572432
+23      Z.92 -0.291829241 0.16474710 -6.147276e-01  0.031069140
+24     Z.102 -0.289274618 0.15844421 -5.998196e-01  0.021270322
+25     Z.112  0.022999676 0.21092151 -3.903989e-01  0.436398231
+26     Z.122  0.465561564 0.20321519  6.726711e-02  0.863856022
+27     Z.132  0.465561564 0.20321519  6.726711e-02  0.863856022
+28     Z.142  0.345005295 0.19729023 -4.167645e-02  0.731687040
+29     Z.152  0.192382443 0.20361273 -2.066912e-01  0.591456067
+30      Z.33 -0.003385563 0.01143310 -2.579403e-02  0.019022901
+31      Z.43  0.009973665 0.01199059 -1.352747e-02  0.033474795
+32      Z.53  0.001045758 0.01204757 -2.256705e-02  0.024658568
+33      Z.63  0.490280084 0.13430076  2.270554e-01  0.753504736
+34      Z.73  0.621164896 0.14324020  3.404193e-01  0.901910523
+35      Z.83  0.591159616 0.13928171  3.181725e-01  0.864146755
+36      Z.93  0.604557381 0.14512785  3.201120e-01  0.889002748
+37     Z.103  0.583940385 0.13966140  3.102091e-01  0.857671708
+38     Z.113 -0.300144000 0.20573482 -7.033768e-01  0.103088837
+39     Z.123  0.049550566 0.18518812 -3.134115e-01  0.412512605
+40     Z.133  0.049550566 0.18518812 -3.134115e-01  0.412512605
+41     Z.143 -0.021315605 0.18402043 -3.819890e-01  0.339357808
+42     Z.153 -0.143772480 0.19544393 -5.268355e-01  0.239290577
+43    R.diag  0.784145885 0.16426252  4.621973e-01  1.106094503
+44 R.offdiag  0.778432093 0.16426222  4.564841e-01  1.100380126
+
+GLANCE:
+    coef.det    sigma df   logLik       AIC      AICc convergence errors
+1 0.00362409 1.248622 44 249.6931 -411.3862 -405.1005          10      1

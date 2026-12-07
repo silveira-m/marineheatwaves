@@ -100,7 +100,7 @@ if import_data == 'y':
     # --------------------------------------------------------
     # ZONES: load shapefile and KEEP the 3 polygons separate
     # --------------------------------------------------------
-    shp_path = "600m/600m.shp"   # <- change this
+    shp_path = "401_600m/401_600m.shp"   # <- change this
     gdf = gpd.read_file(shp_path)
 
     if gdf.crs and gdf.crs.to_epsg() != 4326:
