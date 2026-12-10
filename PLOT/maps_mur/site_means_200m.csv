@@ -1,0 +1,25 @@
+site,metric,unit,n_cells,mean,p10,p90,zone_percentile,pct_hotspot,pct_quieter
+Lagos,freq,events per grid cell per year,159.0000,2.1674,2.0000,2.3478,58.0258,13.8365,0.6289
+Lagos,dur,days,159.0000,12.3163,11.6168,13.1111,55.4428,4.4025,5.0314
+Lagos,inten,°C,159.0000,2.2094,2.1646,2.2552,79.3665,19.4969,0.0000
+Lagos,days_yr,days per year,159.0000,26.6273,25.6522,27.5739,63.6839,5.0314,0.0000
+Albufeira,freq,events per grid cell per year,148.0000,2.2250,2.0870,2.3478,80.1968,22.9730,0.0000
+Albufeira,dur,days,148.0000,12.0691,11.6219,12.5166,40.7442,0.0000,1.3514
+Albufeira,inten,°C,148.0000,2.2573,2.2036,2.3136,93.6962,62.8378,0.0000
+Albufeira,days_yr,days per year,148.0000,26.8220,25.6826,27.9130,68.9729,18.9189,0.0000
+Faro,freq,events per grid cell per year,125.0000,2.1576,2.0435,2.2609,58.0258,4.0000,0.0000
+Faro,dur,days,125.0000,11.5366,10.9615,12.2605,15.8364,0.0000,44.0000
+Faro,inten,°C,125.0000,2.2069,2.1414,2.2664,78.5055,22.4000,0.0000
+Faro,days_yr,days per year,125.0000,24.8525,24.1913,25.5217,18.3272,0.0000,17.6000
+Tavira,freq,events per grid cell per year,102.0000,2.1125,2.0000,2.2609,45.7872,0.0000,3.9216
+Tavira,dur,days,102.0000,12.0452,11.0058,12.7102,39.6371,0.9804,18.6275
+Tavira,inten,°C,102.0000,2.2243,2.1910,2.2563,84.0098,25.4902,0.0000
+Tavira,days_yr,days per year,102.0000,25.3875,24.5435,26.0826,31.2731,0.0000,9.8039
+Tavira − Faro,freq,events per grid cell per year,,-0.0450,,,-12.2386,,
+Tavira − Faro,dur,days,,0.5087,,,23.8007,,
+Tavira − Faro,inten,°C,,0.0174,,,5.5043,,
+Tavira − Faro,days_yr,days per year,,0.5349,,,12.9459,,
+Albufeira − Lagos,freq,events per grid cell per year,,0.0577,,,22.1710,,
+Albufeira − Lagos,dur,days,,-0.2472,,,-14.6986,,
+Albufeira − Lagos,inten,°C,,0.0479,,,14.3296,,
+Albufeira − Lagos,days_yr,days per year,,0.1947,,,5.2891,,

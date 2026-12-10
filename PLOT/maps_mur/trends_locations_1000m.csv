@@ -1,0 +1,105 @@
+location,zone,metric,slope_per_decade,p
+Vila Praia de Âncora,NW,inten,-0.11819,0.69641
+Vila Praia de Âncora,NW,dur,1.20519,0.46800
+Vila Praia de Âncora,NW,freq,0.12698,0.75099
+Vila Praia de Âncora,NW,ext,1.19509,0.53040
+Viana do Castelo,NW,inten,-0.08552,0.46800
+Viana do Castelo,NW,dur,0.60825,0.82364
+Viana do Castelo,NW,freq,0.09278,0.81199
+Viana do Castelo,NW,ext,0.35564,0.83457
+Castelo de Neiva,NW,inten,-0.14088,0.32321
+Castelo de Neiva,NW,dur,1.32851,0.41959
+Castelo de Neiva,NW,freq,0.01261,0.83234
+Castelo de Neiva,NW,ext,0.52317,0.75122
+Póvoa de Varzim,NW,inten,-0.11503,0.50305
+Póvoa de Varzim,NW,dur,1.25485,0.34184
+Póvoa de Varzim,NW,freq,0.00000,0.95782
+Póvoa de Varzim,NW,ext,0.79636,0.83457
+Vila do Conde,NW,inten,-0.14042,0.40203
+Vila do Conde,NW,dur,1.47849,0.46329
+Vila do Conde,NW,freq,0.00000,1.00000
+Vila do Conde,NW,ext,1.52054,0.53040
+Matosinhos,NW,inten,-0.16332,0.18884
+Matosinhos,NW,dur,0.98053,0.75122
+Matosinhos,NW,freq,0.02315,0.83211
+Matosinhos,NW,ext,0.67601,0.75403
+Aveiro,NW,inten,-0.20507,0.15537
+Aveiro,NW,dur,0.52205,0.91685
+Aveiro,NW,freq,0.73383,0.13078
+Aveiro,NW,ext,2.75828,0.12652
+Mira,NW,inten,-0.18100,0.15537
+Mira,NW,dur,1.71447,0.34571
+Mira,NW,freq,0.24390,0.40988
+Mira,NW,ext,2.56360,0.24828
+Figueira da Foz,NW,inten,-0.27544,0.16029
+Figueira da Foz,NW,dur,1.73634,0.16029
+Figueira da Foz,NW,freq,0.25851,0.45682
+Figueira da Foz,NW,ext,1.68310,0.22425
+Nazaré,NW,inten,-0.29401,0.02215
+Nazaré,NW,dur,-0.58469,0.83468
+Nazaré,NW,freq,0.20924,0.59697
+Nazaré,NW,ext,0.92348,0.63439
+Peniche,NW,inten,-0.22407,0.06381
+Peniche,NW,dur,-0.47990,0.82268
+Peniche,NW,freq,0.06793,0.81182
+Peniche,NW,ext,0.20564,0.79144
+Cascais,SW,inten,-0.14294,0.14584
+Cascais,SW,dur,-1.15193,0.35139
+Cascais,SW,freq,-1.00000,0.06796
+Cascais,SW,ext,-2.44125,0.20432
+Trafaria,SW,inten,-0.22539,0.02215
+Trafaria,SW,dur,-0.60685,0.45009
+Trafaria,SW,freq,-0.11719,0.42661
+Trafaria,SW,ext,-1.21920,0.42802
+Costa da Caparica,SW,inten,-0.20267,0.03976
+Costa da Caparica,SW,dur,-0.78835,0.54242
+Costa da Caparica,SW,freq,-0.25543,0.47508
+Costa da Caparica,SW,ext,-0.89278,0.56072
+Sesimbra,SW,inten,-0.13500,0.05636
+Sesimbra,SW,dur,-1.34943,0.35364
+Sesimbra,SW,freq,0.10924,0.83261
+Sesimbra,SW,ext,-0.58321,0.83261
+Setúbal,SW,inten,-0.14830,0.07452
+Setúbal,SW,dur,-0.85401,0.61193
+Setúbal,SW,freq,0.35714,0.56044
+Setúbal,SW,ext,0.25532,0.67250
+Sines,SW,inten,-0.11041,0.21747
+Sines,SW,dur,-0.95694,0.57701
+Sines,SW,freq,-0.16156,0.61556
+Sines,SW,ext,-0.57718,0.63820
+Vila Nova de Milfontes,SW,inten,-0.12859,0.37120
+Vila Nova de Milfontes,SW,dur,0.24691,0.82364
+Vila Nova de Milfontes,SW,freq,0.13713,0.81182
+Vila Nova de Milfontes,SW,ext,0.11047,0.95837
+Baleeira (Sagres),S,inten,-0.11558,0.45504
+Baleeira (Sagres),S,dur,2.19045,0.17633
+Baleeira (Sagres),S,freq,0.33400,0.56108
+Baleeira (Sagres),S,ext,1.44591,0.49214
+Lagos,S,inten,-0.22169,0.21747
+Lagos,S,dur,1.76762,0.17527
+Lagos,S,freq,0.88000,0.29437
+Lagos,S,ext,1.71694,0.31938
+Rio Arade (Portimão),S,inten,-0.24615,0.18588
+Rio Arade (Portimão),S,dur,0.45226,0.77017
+Rio Arade (Portimão),S,freq,1.11111,0.05651
+Rio Arade (Portimão),S,ext,3.31246,0.26671
+Albufeira,S,inten,-0.17361,0.35364
+Albufeira,S,dur,1.76737,0.26749
+Albufeira,S,freq,0.82192,0.07660
+Albufeira,S,ext,2.35744,0.10693
+Quarteira,S,inten,-0.07828,0.65450
+Quarteira,S,dur,2.81846,0.13879
+Quarteira,S,freq,1.05903,0.03681
+Quarteira,S,ext,2.86619,0.02308
+Olhão,S,inten,-0.19248,0.45504
+Olhão,S,dur,2.23381,0.21860
+Olhão,S,freq,1.22103,0.03001
+Olhão,S,ext,4.17388,0.01205
+Fuzeta,S,inten,-0.22174,0.24220
+Fuzeta,S,dur,1.90377,0.23814
+Fuzeta,S,freq,1.30435,0.02149
+Fuzeta,S,ext,4.27801,0.02008
+Vila Real de Santo António,S,inten,0.10431,0.62882
+Vila Real de Santo António,S,dur,2.80809,0.08006
+Vila Real de Santo António,S,freq,0.72034,0.09490
+Vila Real de Santo António,S,ext,3.77562,0.04137
