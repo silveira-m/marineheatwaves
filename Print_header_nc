@@ -1,0 +1,16 @@
+import xarray as xr
+
+path = "/Users/miguelsilveira/Documents/GitHub/marineheatwaves/L_sst_20020601_20261130.nc"  # your real file
+
+ds = xr.open_dataset(path)
+
+print(ds)                       # full header summary
+print("\nGlobal attributes:")
+print(ds.attrs)
+
+print("\nVariable attributes:")
+for name in ds.variables:
+    print(f"\n{name}:")
+    print(ds[name].attrs)
+
+ds.close()

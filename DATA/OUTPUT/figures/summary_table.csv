@@ -1,0 +1,17 @@
+dataset,,MUR,MUR,OISST,OISST
+test,,all_deseas,summer_year,all_deseas,summer_year
+max_extent_frac,NW,-0.28**,-0.52*,-0.30**,-0.47*
+max_extent_frac,SW,-0.29**,-0.39,-0.25**,-0.25
+max_extent_frac,S,-0.14,-0.22,-0.15*,-0.28
+mean_extent_frac,NW,-0.28**,-0.56*,-0.30**,-0.45*
+mean_extent_frac,SW,-0.29**,-0.45,-0.25**,-0.35
+mean_extent_frac,S,-0.14,-0.21,-0.15*,-0.24
+mean_n_events,NW,-0.31**,-0.62**,-0.33**,-0.51**
+mean_n_events,SW,-0.32**,-0.56*,-0.30**,-0.40*
+mean_n_events,S,-0.18*,-0.13,-0.21**,-0.30
+mean_duration_days,NW,-0.43**,-0.42,-0.25**,-0.07
+mean_duration_days,SW,-0.26**,-0.16,-0.25**,-0.04
+mean_duration_days,S,-0.19,-0.13,-0.12,0.00
+mean_intensity_degC,NW,-0.18,0.01,-0.11,-0.02
+mean_intensity_degC,SW,0.03,0.27,0.02,0.05
+mean_intensity_degC,S,-0.04,0.22,0.03,0.10

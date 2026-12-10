@@ -1,0 +1,241 @@
+depth,zone,metric,season,r,p,n
+1000,NW,Events per cell,All months,-0.2843,0.0000,264
+1000,NW,Events per cell,May–Sep,-0.4613,0.0000,109
+1000,NW,Events per cell,Oct–Apr,-0.1827,0.0229,155
+1000,NW,Events per cell,Lag 1 month,-0.2229,0.0003,263
+1000,NW,Spatial extent,All months,-0.2742,0.0000,264
+1000,NW,Spatial extent,May–Sep,-0.3828,0.0000,109
+1000,NW,Spatial extent,Oct–Apr,-0.2303,0.0039,155
+1000,NW,Spatial extent,Lag 1 month,-0.2908,0.0000,263
+1000,NW,Duration,All months,-0.2829,0.0017,121
+1000,NW,Duration,May–Sep,-0.4020,0.0016,59
+1000,NW,Duration,Oct–Apr,-0.1787,0.1646,62
+1000,NW,Duration,Lag 1 month,-0.1012,0.2694,121
+1000,NW,Intensity,All months,-0.1776,0.0416,132
+1000,NW,Intensity,May–Sep,-0.3276,0.0093,62
+1000,NW,Intensity,Oct–Apr,-0.0611,0.6153,70
+1000,NW,Intensity,Lag 1 month,-0.0449,0.6095,132
+1000,S,Events per cell,All months,-0.1841,0.0027,264
+1000,S,Events per cell,May–Sep,-0.2930,0.0020,109
+1000,S,Events per cell,Oct–Apr,-0.1104,0.1713,155
+1000,S,Events per cell,Lag 1 month,-0.0539,0.3838,263
+1000,S,Spatial extent,All months,-0.1070,0.0828,264
+1000,S,Spatial extent,May–Sep,-0.2208,0.0211,109
+1000,S,Spatial extent,Oct–Apr,-0.0518,0.5218,155
+1000,S,Spatial extent,Lag 1 month,-0.0867,0.1611,263
+1000,S,Duration,All months,-0.1726,0.0366,147
+1000,S,Duration,May–Sep,-0.2341,0.0495,71
+1000,S,Duration,Oct–Apr,-0.1166,0.3157,76
+1000,S,Duration,Lag 1 month,-0.0339,0.6845,146
+1000,S,Intensity,All months,-0.1440,0.0749,154
+1000,S,Intensity,May–Sep,-0.3126,0.0060,76
+1000,S,Intensity,Oct–Apr,-0.0477,0.6783,78
+1000,S,Intensity,Lag 1 month,0.1003,0.2174,153
+1000,SW,Events per cell,All months,-0.3224,0.0000,275
+1000,SW,Events per cell,May–Sep,-0.3838,0.0000,114
+1000,SW,Events per cell,Oct–Apr,-0.2994,0.0001,161
+1000,SW,Events per cell,Lag 1 month,-0.1814,0.0026,274
+1000,SW,Spatial extent,All months,-0.2703,0.0000,275
+1000,SW,Spatial extent,May–Sep,-0.3267,0.0004,114
+1000,SW,Spatial extent,Oct–Apr,-0.2501,0.0014,161
+1000,SW,Spatial extent,Lag 1 month,-0.2381,0.0001,274
+1000,SW,Duration,All months,-0.1998,0.0110,161
+1000,SW,Duration,May–Sep,-0.2316,0.0427,77
+1000,SW,Duration,Oct–Apr,-0.1730,0.1156,84
+1000,SW,Duration,Lag 1 month,-0.1152,0.1457,161
+1000,SW,Intensity,All months,-0.1234,0.1090,170
+1000,SW,Intensity,May–Sep,-0.2272,0.0401,82
+1000,SW,Intensity,Oct–Apr,-0.0331,0.7596,88
+1000,SW,Intensity,Lag 1 month,-0.0453,0.5573,170
+200,NW,Events per cell,All months,-0.2782,0.0000,264
+200,NW,Events per cell,May–Sep,-0.4512,0.0000,109
+200,NW,Events per cell,Oct–Apr,-0.1748,0.0296,155
+200,NW,Events per cell,Lag 1 month,-0.2046,0.0008,263
+200,NW,Spatial extent,All months,-0.2772,0.0000,264
+200,NW,Spatial extent,May–Sep,-0.3951,0.0000,109
+200,NW,Spatial extent,Oct–Apr,-0.2307,0.0039,155
+200,NW,Spatial extent,Lag 1 month,-0.2893,0.0000,263
+200,NW,Duration,All months,-0.3312,0.0003,114
+200,NW,Duration,May–Sep,-0.4875,0.0002,55
+200,NW,Duration,Oct–Apr,-0.2317,0.0774,59
+200,NW,Duration,Lag 1 month,-0.0782,0.4081,114
+200,NW,Intensity,All months,-0.1979,0.0282,123
+200,NW,Intensity,May–Sep,-0.2909,0.0254,59
+200,NW,Intensity,Oct–Apr,-0.1267,0.3185,64
+200,NW,Intensity,Lag 1 month,-0.0386,0.6720,123
+200,S,Events per cell,All months,-0.2148,0.0004,264
+200,S,Events per cell,May–Sep,-0.2894,0.0023,109
+200,S,Events per cell,Oct–Apr,-0.1712,0.0331,155
+200,S,Events per cell,Lag 1 month,-0.0068,0.9125,263
+200,S,Spatial extent,All months,-0.1271,0.0390,264
+200,S,Spatial extent,May–Sep,-0.2405,0.0118,109
+200,S,Spatial extent,Oct–Apr,-0.0666,0.4100,155
+200,S,Spatial extent,Lag 1 month,-0.0674,0.2765,263
+200,S,Duration,All months,-0.1747,0.0679,110
+200,S,Duration,May–Sep,-0.4455,0.0022,45
+200,S,Duration,Oct–Apr,-0.0647,0.6084,65
+200,S,Duration,Lag 1 month,-0.0043,0.9644,110
+200,S,Intensity,All months,-0.0513,0.5799,119
+200,S,Intensity,May–Sep,-0.0978,0.4946,51
+200,S,Intensity,Oct–Apr,-0.0537,0.6638,68
+200,S,Intensity,Lag 1 month,0.1807,0.0492,119
+200,SW,Events per cell,All months,-0.2867,0.0000,275
+200,SW,Events per cell,May–Sep,-0.3792,0.0000,114
+200,SW,Events per cell,Oct–Apr,-0.2496,0.0014,161
+200,SW,Events per cell,Lag 1 month,-0.1668,0.0056,274
+200,SW,Spatial extent,All months,-0.2562,0.0000,275
+200,SW,Spatial extent,May–Sep,-0.3352,0.0003,114
+200,SW,Spatial extent,Oct–Apr,-0.2142,0.0064,161
+200,SW,Spatial extent,Lag 1 month,-0.2304,0.0001,274
+200,SW,Duration,All months,-0.2183,0.0098,139
+200,SW,Duration,May–Sep,-0.2931,0.0145,69
+200,SW,Duration,Oct–Apr,-0.1621,0.1800,70
+200,SW,Duration,Lag 1 month,-0.1177,0.1676,139
+200,SW,Intensity,All months,-0.0404,0.6225,151
+200,SW,Intensity,May–Sep,-0.1649,0.1664,72
+200,SW,Intensity,Oct–Apr,0.0939,0.4104,79
+200,SW,Intensity,Lag 1 month,-0.0800,0.3286,151
+400,NW,Events per cell,All months,-0.2833,0.0000,264
+400,NW,Events per cell,May–Sep,-0.4551,0.0000,109
+400,NW,Events per cell,Oct–Apr,-0.1808,0.0244,155
+400,NW,Events per cell,Lag 1 month,-0.2198,0.0003,263
+400,NW,Spatial extent,All months,-0.2746,0.0000,264
+400,NW,Spatial extent,May–Sep,-0.3889,0.0000,109
+400,NW,Spatial extent,Oct–Apr,-0.2287,0.0042,155
+400,NW,Spatial extent,Lag 1 month,-0.2893,0.0000,263
+400,NW,Duration,All months,-0.3175,0.0005,116
+400,NW,Duration,May–Sep,-0.4491,0.0005,56
+400,NW,Duration,Oct–Apr,-0.2186,0.0933,60
+400,NW,Duration,Lag 1 month,-0.0874,0.3509,116
+400,NW,Intensity,All months,-0.1930,0.0311,125
+400,NW,Intensity,May–Sep,-0.2853,0.0271,60
+400,NW,Intensity,Oct–Apr,-0.1205,0.3390,65
+400,NW,Intensity,Lag 1 month,-0.0391,0.6652,125
+400,S,Events per cell,All months,-0.2141,0.0005,264
+400,S,Events per cell,May–Sep,-0.2884,0.0024,109
+400,S,Events per cell,Oct–Apr,-0.1712,0.0332,155
+400,S,Events per cell,Lag 1 month,-0.0021,0.9732,263
+400,S,Spatial extent,All months,-0.1282,0.0374,264
+400,S,Spatial extent,May–Sep,-0.2416,0.0114,109
+400,S,Spatial extent,Oct–Apr,-0.0672,0.4062,155
+400,S,Spatial extent,Lag 1 month,-0.0649,0.2943,263
+400,S,Duration,All months,-0.1744,0.0672,111
+400,S,Duration,May–Sep,-0.4402,0.0020,47
+400,S,Duration,Oct–Apr,-0.0580,0.6487,64
+400,S,Duration,Lag 1 month,-0.0300,0.7550,111
+400,S,Intensity,All months,-0.0666,0.4697,120
+400,S,Intensity,May–Sep,-0.1147,0.4133,53
+400,S,Intensity,Oct–Apr,-0.0792,0.5242,67
+400,S,Intensity,Lag 1 month,0.1345,0.1431,120
+400,SW,Events per cell,All months,-0.3077,0.0000,275
+400,SW,Events per cell,May–Sep,-0.3838,0.0000,114
+400,SW,Events per cell,Oct–Apr,-0.2797,0.0003,161
+400,SW,Events per cell,Lag 1 month,-0.1675,0.0055,274
+400,SW,Spatial extent,All months,-0.2718,0.0000,275
+400,SW,Spatial extent,May–Sep,-0.3365,0.0003,114
+400,SW,Spatial extent,Oct–Apr,-0.2410,0.0021,161
+400,SW,Spatial extent,Lag 1 month,-0.2322,0.0001,274
+400,SW,Duration,All months,-0.1858,0.0253,145
+400,SW,Duration,May–Sep,-0.2089,0.0827,70
+400,SW,Duration,Oct–Apr,-0.1526,0.1913,75
+400,SW,Duration,Lag 1 month,-0.1210,0.1472,145
+400,SW,Intensity,All months,-0.0642,0.4347,150
+400,SW,Intensity,May–Sep,-0.1540,0.1999,71
+400,SW,Intensity,Oct–Apr,0.0379,0.7400,79
+400,SW,Intensity,Lag 1 month,-0.0779,0.3434,150
+600,NW,Events per cell,All months,-0.2847,0.0000,264
+600,NW,Events per cell,May–Sep,-0.4570,0.0000,109
+600,NW,Events per cell,Oct–Apr,-0.1862,0.0204,155
+600,NW,Events per cell,Lag 1 month,-0.2220,0.0003,263
+600,NW,Spatial extent,All months,-0.2752,0.0000,264
+600,NW,Spatial extent,May–Sep,-0.3896,0.0000,109
+600,NW,Spatial extent,Oct–Apr,-0.2302,0.0040,155
+600,NW,Spatial extent,Lag 1 month,-0.2908,0.0000,263
+600,NW,Duration,All months,-0.2878,0.0015,119
+600,NW,Duration,May–Sep,-0.4373,0.0007,57
+600,NW,Duration,Oct–Apr,-0.1771,0.1685,62
+600,NW,Duration,Lag 1 month,-0.0962,0.2979,119
+600,NW,Intensity,All months,-0.1475,0.0928,131
+600,NW,Intensity,May–Sep,-0.2779,0.0301,61
+600,NW,Intensity,Oct–Apr,-0.0502,0.6798,70
+600,NW,Intensity,Lag 1 month,-0.0488,0.5798,131
+600,S,Events per cell,All months,-0.2132,0.0005,264
+600,S,Events per cell,May–Sep,-0.2962,0.0018,109
+600,S,Events per cell,Oct–Apr,-0.1550,0.0541,155
+600,S,Events per cell,Lag 1 month,-0.0255,0.6811,263
+600,S,Spatial extent,All months,-0.1317,0.0325,264
+600,S,Spatial extent,May–Sep,-0.2316,0.0154,109
+600,S,Spatial extent,Oct–Apr,-0.0722,0.3718,155
+600,S,Spatial extent,Lag 1 month,-0.0769,0.2141,263
+600,S,Duration,All months,-0.2273,0.0108,125
+600,S,Duration,May–Sep,-0.3602,0.0069,55
+600,S,Duration,Oct–Apr,-0.1470,0.2247,70
+600,S,Duration,Lag 1 month,-0.0300,0.7401,125
+600,S,Intensity,All months,-0.1539,0.0792,131
+600,S,Intensity,May–Sep,-0.1445,0.2705,60
+600,S,Intensity,Oct–Apr,-0.1988,0.0966,71
+600,S,Intensity,Lag 1 month,0.2151,0.0136,131
+600,SW,Events per cell,All months,-0.3174,0.0000,275
+600,SW,Events per cell,May–Sep,-0.3861,0.0000,114
+600,SW,Events per cell,Oct–Apr,-0.2918,0.0002,161
+600,SW,Events per cell,Lag 1 month,-0.1765,0.0034,274
+600,SW,Spatial extent,All months,-0.2737,0.0000,275
+600,SW,Spatial extent,May–Sep,-0.3355,0.0003,114
+600,SW,Spatial extent,Oct–Apr,-0.2474,0.0016,161
+600,SW,Spatial extent,Lag 1 month,-0.2379,0.0001,274
+600,SW,Duration,All months,-0.1802,0.0279,149
+600,SW,Duration,May–Sep,-0.2111,0.0772,71
+600,SW,Duration,Oct–Apr,-0.1469,0.1992,78
+600,SW,Duration,Lag 1 month,-0.1322,0.1080,149
+600,SW,Intensity,All months,-0.0865,0.2816,157
+600,SW,Intensity,May–Sep,-0.2012,0.0857,74
+600,SW,Intensity,Oct–Apr,0.0317,0.7759,83
+600,SW,Intensity,Lag 1 month,-0.0695,0.3870,157
+800,NW,Events per cell,All months,-0.2854,0.0000,264
+800,NW,Events per cell,May–Sep,-0.4614,0.0000,109
+800,NW,Events per cell,Oct–Apr,-0.1859,0.0206,155
+800,NW,Events per cell,Lag 1 month,-0.2229,0.0003,263
+800,NW,Spatial extent,All months,-0.2752,0.0000,264
+800,NW,Spatial extent,May–Sep,-0.3834,0.0000,109
+800,NW,Spatial extent,Oct–Apr,-0.2295,0.0041,155
+800,NW,Spatial extent,Lag 1 month,-0.2905,0.0000,263
+800,NW,Duration,All months,-0.2883,0.0015,119
+800,NW,Duration,May–Sep,-0.4305,0.0008,57
+800,NW,Duration,Oct–Apr,-0.1740,0.1762,62
+800,NW,Duration,Lag 1 month,-0.0918,0.3209,119
+800,NW,Intensity,All months,-0.1563,0.0747,131
+800,NW,Intensity,May–Sep,-0.2689,0.0362,61
+800,NW,Intensity,Oct–Apr,-0.0724,0.5515,70
+800,NW,Intensity,Lag 1 month,-0.0493,0.5758,131
+800,S,Events per cell,All months,-0.1957,0.0014,264
+800,S,Events per cell,May–Sep,-0.2903,0.0022,109
+800,S,Events per cell,Oct–Apr,-0.1295,0.1082,155
+800,S,Events per cell,Lag 1 month,-0.0487,0.4316,263
+800,S,Spatial extent,All months,-0.1206,0.0504,264
+800,S,Spatial extent,May–Sep,-0.2258,0.0182,109
+800,S,Spatial extent,Oct–Apr,-0.0636,0.4317,155
+800,S,Spatial extent,Lag 1 month,-0.0790,0.2016,263
+800,S,Duration,All months,-0.1621,0.0593,136
+800,S,Duration,May–Sep,-0.2148,0.0883,64
+800,S,Duration,Oct–Apr,-0.1057,0.3768,72
+800,S,Duration,Lag 1 month,-0.0642,0.4581,136
+800,S,Intensity,All months,-0.1583,0.0599,142
+800,S,Intensity,May–Sep,-0.1830,0.1324,69
+800,S,Intensity,Oct–Apr,-0.1870,0.1132,73
+800,S,Intensity,Lag 1 month,0.1167,0.1665,142
+800,SW,Events per cell,All months,-0.3201,0.0000,275
+800,SW,Events per cell,May–Sep,-0.3857,0.0000,114
+800,SW,Events per cell,Oct–Apr,-0.2950,0.0001,161
+800,SW,Events per cell,Lag 1 month,-0.1787,0.0030,274
+800,SW,Spatial extent,All months,-0.2723,0.0000,275
+800,SW,Spatial extent,May–Sep,-0.3305,0.0003,114
+800,SW,Spatial extent,Oct–Apr,-0.2503,0.0014,161
+800,SW,Spatial extent,Lag 1 month,-0.2345,0.0001,274
+800,SW,Duration,All months,-0.1933,0.0149,158
+800,SW,Duration,May–Sep,-0.2066,0.0774,74
+800,SW,Duration,Oct–Apr,-0.1837,0.0944,84
+800,SW,Duration,Lag 1 month,-0.1328,0.0963,158
+800,SW,Intensity,All months,-0.1167,0.1356,165
+800,SW,Intensity,May–Sep,-0.2115,0.0630,78
+800,SW,Intensity,Oct–Apr,-0.0299,0.7831,87
+800,SW,Intensity,Lag 1 month,-0.0572,0.4659,165
