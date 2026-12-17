@@ -1,0 +1,188 @@
+Metric,Variable,Zone,Period,ρ,p
+MHW days,WeMO index,SW,All months,-0.17,0.015
+MHW days,WeMO index,SW,Annual,-0.72,0.001
+MHW days,WeMO index,S,Summer (JJA),-0.43,0.001
+MHW days,WeMO index,S,Annual,-0.59,0.01
+MHW days,NAO index,SW,Spring (MAM),-0.25,0.037
+MHW days,Upwelling index,NW,All months,-0.28,0.0
+MHW days,Upwelling index,NW,Summer (JJA),-0.46,0.0
+MHW days,Upwelling index,NW,Autumn (SON),-0.46,0.0
+MHW days,Upwelling index,SW,All months,-0.27,0.0
+MHW days,Upwelling index,SW,Summer (JJA),-0.3,0.011
+MHW days,Upwelling index,SW,Autumn (SON),-0.38,0.001
+MHW days,Upwelling index,S,All months,-0.15,0.025
+MHW days,Upwelling index,S,Summer (JJA),-0.45,0.0
+MHW days,Insolation,NW,Autumn (SON),-0.43,0.0
+MHW days,Cloud cover,NW,All months,0.14,0.04
+MHW days,Cloud cover,NW,Summer (JJA),0.26,0.03
+MHW days,Cloud cover,NW,Autumn (SON),0.42,0.0
+MHW days,Air temperature 2 m,NW,All months,0.46,0.0
+MHW days,Air temperature 2 m,NW,Winter (DJF),0.46,0.0
+MHW days,Air temperature 2 m,NW,Spring (MAM),0.63,0.0
+MHW days,Air temperature 2 m,NW,Summer (JJA),0.3,0.013
+MHW days,Air temperature 2 m,NW,Autumn (SON),0.52,0.0
+MHW days,Air temperature 2 m,NW,Annual,0.56,0.006
+MHW days,Air temperature 2 m,SW,All months,0.56,0.0
+MHW days,Air temperature 2 m,SW,Winter (DJF),0.47,0.0
+MHW days,Air temperature 2 m,SW,Spring (MAM),0.56,0.0
+MHW days,Air temperature 2 m,SW,Summer (JJA),0.65,0.0
+MHW days,Air temperature 2 m,SW,Autumn (SON),0.6,0.0
+MHW days,Air temperature 2 m,SW,Annual,0.44,0.038
+MHW days,Air temperature 2 m,S,All months,0.66,0.0
+MHW days,Air temperature 2 m,S,Winter (DJF),0.57,0.0
+MHW days,Air temperature 2 m,S,Spring (MAM),0.58,0.0
+MHW days,Air temperature 2 m,S,Summer (JJA),0.68,0.0
+MHW days,Air temperature 2 m,S,Autumn (SON),0.79,0.0
+MHW days,Air temperature 2 m,S,Annual,0.62,0.002
+Max extent (fraction of zone),WeMO index,SW,All months,-0.14,0.04
+Max extent (fraction of zone),WeMO index,SW,Annual,-0.63,0.005
+Max extent (fraction of zone),WeMO index,S,Summer (JJA),-0.39,0.004
+Max extent (fraction of zone),WeMO index,S,Annual,-0.57,0.014
+Max extent (fraction of zone),NAO index,NW,Autumn (SON),-0.26,0.03
+Max extent (fraction of zone),Upwelling index,NW,All months,-0.28,0.0
+Max extent (fraction of zone),Upwelling index,NW,Summer (JJA),-0.45,0.0
+Max extent (fraction of zone),Upwelling index,NW,Autumn (SON),-0.5,0.0
+Max extent (fraction of zone),Upwelling index,NW,Annual,-0.72,0.0
+Max extent (fraction of zone),Upwelling index,SW,All months,-0.29,0.0
+Max extent (fraction of zone),Upwelling index,SW,Winter (DJF),-0.27,0.022
+Max extent (fraction of zone),Upwelling index,SW,Summer (JJA),-0.31,0.01
+Max extent (fraction of zone),Upwelling index,SW,Autumn (SON),-0.44,0.0
+Max extent (fraction of zone),Upwelling index,S,All months,-0.14,0.036
+Max extent (fraction of zone),Upwelling index,S,Summer (JJA),-0.42,0.0
+Max extent (fraction of zone),Insolation,NW,Autumn (SON),-0.46,0.0
+Max extent (fraction of zone),Cloud cover,NW,All months,0.14,0.046
+Max extent (fraction of zone),Cloud cover,NW,Summer (JJA),0.24,0.044
+Max extent (fraction of zone),Cloud cover,NW,Autumn (SON),0.46,0.0
+Max extent (fraction of zone),Air temperature 2 m,NW,All months,0.45,0.0
+Max extent (fraction of zone),Air temperature 2 m,NW,Winter (DJF),0.45,0.0
+Max extent (fraction of zone),Air temperature 2 m,NW,Spring (MAM),0.62,0.0
+Max extent (fraction of zone),Air temperature 2 m,NW,Summer (JJA),0.27,0.028
+Max extent (fraction of zone),Air temperature 2 m,NW,Autumn (SON),0.51,0.0
+Max extent (fraction of zone),Air temperature 2 m,SW,All months,0.55,0.0
+Max extent (fraction of zone),Air temperature 2 m,SW,Winter (DJF),0.49,0.0
+Max extent (fraction of zone),Air temperature 2 m,SW,Spring (MAM),0.55,0.0
+Max extent (fraction of zone),Air temperature 2 m,SW,Summer (JJA),0.61,0.0
+Max extent (fraction of zone),Air temperature 2 m,SW,Autumn (SON),0.58,0.0
+Max extent (fraction of zone),Air temperature 2 m,SW,Annual,0.43,0.043
+Max extent (fraction of zone),Air temperature 2 m,S,All months,0.65,0.0
+Max extent (fraction of zone),Air temperature 2 m,S,Winter (DJF),0.56,0.0
+Max extent (fraction of zone),Air temperature 2 m,S,Spring (MAM),0.57,0.0
+Max extent (fraction of zone),Air temperature 2 m,S,Summer (JJA),0.65,0.0
+Max extent (fraction of zone),Air temperature 2 m,S,Autumn (SON),0.8,0.0
+Max extent (fraction of zone),Air temperature 2 m,S,Annual,0.47,0.022
+Cumulative intensity (°C·days),WeMO index,SW,All months,-0.15,0.031
+Cumulative intensity (°C·days),WeMO index,SW,Annual,-0.62,0.006
+Cumulative intensity (°C·days),WeMO index,S,Summer (JJA),-0.42,0.001
+Cumulative intensity (°C·days),WeMO index,S,Annual,-0.55,0.018
+Cumulative intensity (°C·days),NAO index,NW,Autumn (SON),-0.26,0.029
+Cumulative intensity (°C·days),NAO index,SW,Spring (MAM),-0.25,0.041
+Cumulative intensity (°C·days),Upwelling index,NW,All months,-0.28,0.0
+Cumulative intensity (°C·days),Upwelling index,NW,Summer (JJA),-0.46,0.0
+Cumulative intensity (°C·days),Upwelling index,NW,Autumn (SON),-0.49,0.0
+Cumulative intensity (°C·days),Upwelling index,NW,Annual,-0.55,0.008
+Cumulative intensity (°C·days),Upwelling index,SW,All months,-0.29,0.0
+Cumulative intensity (°C·days),Upwelling index,SW,Winter (DJF),-0.27,0.024
+Cumulative intensity (°C·days),Upwelling index,SW,Summer (JJA),-0.32,0.008
+Cumulative intensity (°C·days),Upwelling index,SW,Autumn (SON),-0.39,0.001
+Cumulative intensity (°C·days),Upwelling index,S,All months,-0.15,0.021
+Cumulative intensity (°C·days),Upwelling index,S,Summer (JJA),-0.44,0.0
+Cumulative intensity (°C·days),Insolation,NW,Autumn (SON),-0.46,0.0
+Cumulative intensity (°C·days),Cloud cover,NW,All months,0.14,0.033
+Cumulative intensity (°C·days),Cloud cover,NW,Summer (JJA),0.26,0.03
+Cumulative intensity (°C·days),Cloud cover,NW,Autumn (SON),0.44,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,NW,All months,0.46,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,NW,Winter (DJF),0.46,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,NW,Spring (MAM),0.66,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,NW,Summer (JJA),0.29,0.018
+Cumulative intensity (°C·days),Air temperature 2 m,NW,Autumn (SON),0.51,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,NW,Annual,0.56,0.006
+Cumulative intensity (°C·days),Air temperature 2 m,SW,All months,0.56,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,SW,Winter (DJF),0.49,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,SW,Spring (MAM),0.56,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,SW,Summer (JJA),0.64,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,SW,Autumn (SON),0.58,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,S,All months,0.66,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,S,Winter (DJF),0.56,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,S,Spring (MAM),0.59,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,S,Summer (JJA),0.67,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,S,Autumn (SON),0.79,0.0
+Cumulative intensity (°C·days),Air temperature 2 m,S,Annual,0.56,0.006
+Number of events (pixel-events),WeMO index,SW,All months,-0.19,0.005
+Number of events (pixel-events),WeMO index,SW,Spring (MAM),-0.29,0.035
+Number of events (pixel-events),WeMO index,SW,Annual,-0.74,0.0
+Number of events (pixel-events),WeMO index,S,All months,-0.21,0.003
+Number of events (pixel-events),WeMO index,S,Summer (JJA),-0.54,0.0
+Number of events (pixel-events),WeMO index,S,Annual,-0.6,0.009
+Number of events (pixel-events),NAO index,NW,Autumn (SON),-0.26,0.034
+Number of events (pixel-events),NAO index,SW,Spring (MAM),-0.31,0.011
+Number of events (pixel-events),Upwelling index,NW,All months,-0.31,0.0
+Number of events (pixel-events),Upwelling index,NW,Winter (DJF),-0.25,0.041
+Number of events (pixel-events),Upwelling index,NW,Summer (JJA),-0.52,0.0
+Number of events (pixel-events),Upwelling index,NW,Autumn (SON),-0.45,0.0
+Number of events (pixel-events),Upwelling index,NW,Annual,-0.47,0.026
+Number of events (pixel-events),Upwelling index,SW,All months,-0.32,0.0
+Number of events (pixel-events),Upwelling index,SW,Winter (DJF),-0.34,0.004
+Number of events (pixel-events),Upwelling index,SW,Summer (JJA),-0.38,0.001
+Number of events (pixel-events),Upwelling index,SW,Autumn (SON),-0.36,0.002
+Number of events (pixel-events),Upwelling index,S,All months,-0.18,0.004
+Number of events (pixel-events),Upwelling index,S,Summer (JJA),-0.45,0.0
+Number of events (pixel-events),Insolation,NW,Autumn (SON),-0.41,0.001
+Number of events (pixel-events),Insolation,S,Summer (JJA),-0.24,0.045
+Number of events (pixel-events),Cloud cover,NW,All months,0.14,0.029
+Number of events (pixel-events),Cloud cover,NW,Summer (JJA),0.3,0.013
+Number of events (pixel-events),Cloud cover,NW,Autumn (SON),0.37,0.002
+Number of events (pixel-events),Air temperature 2 m,NW,All months,0.5,0.0
+Number of events (pixel-events),Air temperature 2 m,NW,Winter (DJF),0.49,0.0
+Number of events (pixel-events),Air temperature 2 m,NW,Spring (MAM),0.65,0.0
+Number of events (pixel-events),Air temperature 2 m,NW,Summer (JJA),0.35,0.003
+Number of events (pixel-events),Air temperature 2 m,NW,Autumn (SON),0.56,0.0
+Number of events (pixel-events),Air temperature 2 m,NW,Annual,0.64,0.001
+Number of events (pixel-events),Air temperature 2 m,SW,All months,0.57,0.0
+Number of events (pixel-events),Air temperature 2 m,SW,Winter (DJF),0.46,0.0
+Number of events (pixel-events),Air temperature 2 m,SW,Spring (MAM),0.56,0.0
+Number of events (pixel-events),Air temperature 2 m,SW,Summer (JJA),0.71,0.0
+Number of events (pixel-events),Air temperature 2 m,SW,Autumn (SON),0.6,0.0
+Number of events (pixel-events),Air temperature 2 m,SW,Annual,0.58,0.004
+Number of events (pixel-events),Air temperature 2 m,S,All months,0.68,0.0
+Number of events (pixel-events),Air temperature 2 m,S,Winter (DJF),0.53,0.0
+Number of events (pixel-events),Air temperature 2 m,S,Spring (MAM),0.63,0.0
+Number of events (pixel-events),Air temperature 2 m,S,Summer (JJA),0.75,0.0
+Number of events (pixel-events),Air temperature 2 m,S,Autumn (SON),0.79,0.0
+Number of events (pixel-events),Air temperature 2 m,S,Annual,0.71,0.0
+Mean intensity (°C),Upwelling index,NW,All months,-0.19,0.032
+Mean intensity (°C),Upwelling index,NW,Annual,-0.58,0.005
+Mean intensity (°C),Cloud cover,S,Summer (JJA),-0.44,0.009
+Mean intensity (°C),Air temperature 2 m,NW,Spring (MAM),0.36,0.033
+Mean intensity (°C),Air temperature 2 m,SW,Summer (JJA),0.39,0.009
+Mean duration (days),WeMO index,NW,All months,-0.24,0.03
+Mean duration (days),WeMO index,NW,Winter (DJF),-0.73,0.003
+Mean duration (days),WeMO index,SW,All months,-0.29,0.003
+Mean duration (days),WeMO index,SW,Winter (DJF),-0.47,0.049
+Mean duration (days),WeMO index,SW,Spring (MAM),-0.53,0.016
+Mean duration (days),WeMO index,SW,Summer (JJA),-0.35,0.042
+Mean duration (days),WeMO index,S,All months,-0.26,0.014
+Mean duration (days),WeMO index,S,Spring (MAM),-0.45,0.037
+Mean duration (days),WeMO index,S,Summer (JJA),-0.53,0.008
+Mean duration (days),NAO index,S,Annual,0.51,0.013
+Mean duration (days),Upwelling index,NW,All months,-0.43,0.0
+Mean duration (days),Upwelling index,NW,Winter (DJF),-0.49,0.021
+Mean duration (days),Upwelling index,NW,Summer (JJA),-0.51,0.002
+Mean duration (days),Upwelling index,NW,Autumn (SON),-0.52,0.008
+Mean duration (days),Upwelling index,SW,All months,-0.26,0.002
+Mean duration (days),Upwelling index,SW,Autumn (SON),-0.33,0.035
+Mean duration (days),Upwelling index,S,Summer (JJA),-0.55,0.003
+Mean duration (days),Insolation,S,Annual,-0.62,0.002
+Mean duration (days),Cloud cover,NW,All months,0.23,0.013
+Mean duration (days),Air temperature 2 m,NW,All months,0.46,0.0
+Mean duration (days),Air temperature 2 m,NW,Winter (DJF),0.63,0.001
+Mean duration (days),Air temperature 2 m,NW,Spring (MAM),0.48,0.004
+Mean duration (days),Air temperature 2 m,NW,Summer (JJA),0.33,0.048
+Mean duration (days),Air temperature 2 m,NW,Autumn (SON),0.47,0.015
+Mean duration (days),Air temperature 2 m,NW,Annual,0.45,0.033
+Mean duration (days),Air temperature 2 m,SW,All months,0.37,0.0
+Mean duration (days),Air temperature 2 m,SW,Winter (DJF),0.39,0.047
+Mean duration (days),Air temperature 2 m,SW,Summer (JJA),0.45,0.003
+Mean duration (days),Air temperature 2 m,SW,Autumn (SON),0.47,0.002
+Mean duration (days),Air temperature 2 m,S,All months,0.5,0.0
+Mean duration (days),Air temperature 2 m,S,Winter (DJF),0.56,0.002
+Mean duration (days),Air temperature 2 m,S,Summer (JJA),0.64,0.0
