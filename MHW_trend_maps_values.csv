@@ -1,0 +1,51 @@
+,,,,p,p,slope,slope
+Dataset,,,,MUR,OISST,MUR,OISST
+Depth,Kind,Zone,Metric,,,,
+1000,annual,NW,Duration (days),0.412,0.028,0.76,1.441
+1000,annual,NW,Events / yr,0.175,0.0,0.571,0.601
+1000,annual,NW,Extent (% zone),0.246,0.002,2.996,3.433
+1000,annual,NW,Intensity (°C),0.955,0.794,-0.003,0.006
+1000,annual,S,Duration (days),0.041,0.0,1.523,3.177
+1000,annual,S,Events / yr,0.02,0.0,1.086,0.824
+1000,annual,S,Extent (% zone),0.013,0.0,4.969,5.199
+1000,annual,S,Intensity (°C),0.445,0.118,-0.054,-0.043
+1000,annual,SW,Duration (days),0.962,0.085,0.042,1.018
+1000,annual,SW,Events / yr,0.695,0.003,0.184,0.492
+1000,annual,SW,Extent (% zone),0.789,0.004,0.595,2.931
+1000,annual,SW,Intensity (°C),0.345,0.561,-0.043,-0.014
+1000,halfdecade,NW,Duration (days),0.385,0.048,0.631,0.709
+1000,halfdecade,NW,Events / yr,0.364,0.004,0.425,0.327
+1000,halfdecade,NW,Extent (% zone),0.358,0.027,2.427,2.041
+1000,halfdecade,NW,Intensity (°C),0.949,0.882,-0.003,-0.002
+1000,halfdecade,S,Duration (days),0.051,0.006,0.918,1.736
+1000,halfdecade,S,Events / yr,0.178,0.001,0.637,0.427
+1000,halfdecade,S,Extent (% zone),0.153,0.01,3.076,3.007
+1000,halfdecade,S,Intensity (°C),0.295,0.279,-0.023,-0.023
+1000,halfdecade,SW,Duration (days),0.742,0.153,0.139,0.597
+1000,halfdecade,SW,Events / yr,0.615,0.016,0.229,0.256
+1000,halfdecade,SW,Extent (% zone),0.643,0.037,0.925,1.682
+1000,halfdecade,SW,Intensity (°C),0.346,0.486,-0.023,-0.009
+200,annual,NW,Duration (days),0.567,0.038,0.567,1.415
+200,annual,NW,Events / yr,0.188,0.001,0.545,0.526
+200,annual,NW,Extent (% zone),0.271,0.005,2.787,3.061
+200,annual,NW,Intensity (°C),0.959,0.649,-0.003,0.01
+200,annual,S,Duration (days),0.21,0.0,1.043,2.945
+200,annual,S,Events / yr,0.089,0.001,0.822,0.627
+200,annual,S,Extent (% zone),0.092,0.0,3.21,3.987
+200,annual,S,Intensity (°C),0.243,0.525,-0.118,0.024
+200,annual,SW,Duration (days),0.76,0.165,-0.293,0.821
+200,annual,SW,Events / yr,0.82,0.009,0.103,0.453
+200,annual,SW,Extent (% zone),0.938,0.011,0.167,2.439
+200,annual,SW,Intensity (°C),0.386,0.991,-0.047,0.0
+200,halfdecade,NW,Duration (days),0.461,0.067,0.528,0.685
+200,halfdecade,NW,Events / yr,0.372,0.006,0.414,0.283
+200,halfdecade,NW,Extent (% zone),0.369,0.028,2.301,1.799
+200,halfdecade,NW,Intensity (°C),0.93,0.98,-0.005,0.0
+200,halfdecade,S,Duration (days),0.075,0.007,0.621,1.665
+200,halfdecade,S,Events / yr,0.254,0.022,0.479,0.316
+200,halfdecade,S,Extent (% zone),0.23,0.014,2.002,2.199
+200,halfdecade,S,Intensity (°C),0.028,0.693,-0.053,0.01
+200,halfdecade,SW,Duration (days),0.957,0.218,-0.025,0.424
+200,halfdecade,SW,Events / yr,0.685,0.039,0.181,0.236
+200,halfdecade,SW,Extent (% zone),0.734,0.054,0.622,1.368
+200,halfdecade,SW,Intensity (°C),0.295,0.767,-0.027,-0.004
